@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Users</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="view_users.css">
+</head>
+
+<body>
+
+
+    <a href="admin.html" class="text-success m-5 mb-2 mt-3  d-flex justify-content-start w-25 align-items-center">
+        <i class="fa-solid fa-arrow-left "></i>
+        <h3> Back</h3>
+    </a>
+
+    <div class="admin-header">
+
+        <h2>All Registered Users</h2>
+        <p class="text-light">Here you can view details of all users who signed up.</p>
+    </div>
+
+    <div class="container">
+        <table class="table table-bordered table-striped">
+            <thead class="table-success text-center">
+                <tr>
+                    <th>#</th>
+                    <th>Username</th>
+                    <th>First Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+ 		    <th>Password</th>
+                </tr>
+            </thead>
+            <tbody id="users-table-body" class="text-center">
+                <!-- Users will be shown here -->
+            </tbody>
+        </table>
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="view_users.js"></script>
+</body>
+
+</html>

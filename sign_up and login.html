@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign_up and login</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="sign_up and login.css">
+
+</head>
+
+<body>
+    <div class="container" id="container">
+        <div class="form-container sign-up-container m-auto" id="signup-form-container">
+            <form class=" " action="#" id="signup-form">
+                <h1>Create Account</h1>
+
+
+                <!-- Username -->
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="username" placeholder="User Name" required />
+                </div>
+
+                <!-- First Name -->
+                <div class="input-group">
+                    <i class="fas fa-id-badge"></i>
+                    <input type="text" id="first-name" placeholder="First Name" required />
+                </div>
+
+
+                <!-- Phone -->
+                <div class="input-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="number" id="phone" placeholder="Phone Number" required pattern="[0-9]{10,11}" />
+                </div>
+
+                <!-- Email -->
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Email" required />
+                </div>
+
+                <!-- Password -->
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" placeholder="Password" required />
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="confirm-password" placeholder="Confirm Password" required />
+                </div>
+
+                <button class="mb-1" type="submit">Sign Up</button>
+                <p class="switch-text mb-0 mt-1">Have an account? <a href="#" id="show-login">Login</a></p>
+
+            </form>
+
+        </div>
+        <div class="form-container sign-in-container m-auto" id="login-form-container">
+            <form id="signin-form" action="#">
+                <h1>LOGIN..!</h1>
+
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="login-email" placeholder="Email" required />
+                </div>
+
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="login-password" placeholder="Password" required />
+                </div>
+
+                <a href="#">Forgot your password?</a>
+                <button type="submit">LOGIN</button>
+                <p class="switch-text">Don’t have an account? <a href="#" id="show-signup">Sign up</a></p>
+
+            </form>
+        </div>
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <h1>Welcome Back!</h1>
+                    <p>To keep connected with us please login with your personal info</p>
+                    <button class="ghost" id="signIn">Login</button>
+                </div>
+                <div class="overlay-panel overlay-right">
+                    <h1>Hello, Friend!</h1>
+                    <p>Enter your personal details and start journey with us</p>
+                    <button class="ghost" id="signUp">Sign Up</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- error and success msg -->
+    <div id="message" class="message-box">
+        <span id="message-text"></span>
+        <span id="close-message" class="close-btn">✖</span>
+    </div>
+
+    <div id="message" class="error-message">
+        <span id="message-text"></span>
+    </div>
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="sign_up and login.js"></script>
+</body>
+
+</html>
